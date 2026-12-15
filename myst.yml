@@ -1,0 +1,34 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+site:
+  template: book-theme
+  title: NTU BMSE Lab
+  options:
+    logo: assets/images/logo.png
+    favicon: assets/images/logo.png
+  # The site logo/title links to the front page (index.md) at the site root.
+  # MyST nav cannot link to the root "/" directly, so the front page is reached via the logo, and the section pages are linked here.
+  nav:
+    - title: About
+      url: /about
+    - title: Research
+      url: /research
+    - title: People
+      url: /people
+    - title: Publications
+      url: /publications
+    - title: Contact
+      url: /contact
+
+project:
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  # https://mystmd.org/guide/table-of-contents
+  toc:
+    - file: index.md
+    - file: about.md
+    - file: research.md
+    - file: people.md
+    - file: publications.md
+    - file: contact.md
+  bibliography:
+    - references.bib
