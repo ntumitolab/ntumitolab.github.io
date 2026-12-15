@@ -23,7 +23,7 @@ jobs:
         node-version: 'lts/*'
     - name: Build website
       env:
-        BASE_URL: /${{ github.event.repository.name }}
+        BASE_URL: /
       run: |
         npm install -g "jupyter-book"
         jupyter-book build --html
