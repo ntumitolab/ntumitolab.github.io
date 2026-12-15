@@ -5,7 +5,7 @@ site:
   title: NTU BMSE Lab
   options:
     logo: assets/images/logo.png
-    favicon: assets/images/logo.png
+    favicon: assets/images/favicon.ico
   # The site logo/title links to the front page (index.md) at the site root.
   # MyST nav cannot link to the root "/" directly, so the front page is reached via the logo, and the section pages are linked here.
   nav:
