@@ -4,7 +4,7 @@
 inside cells, in cellular bioenergetics and metabolism using systemic and
 quantitative methods to aid both fundamental and clinical research.
 
-![Dividing AC16 human cardiomyocyte cells with mitochondria and FUCCI cell-cycle stainings](assets/images/opengraph.png)
+![Dividing AC16 human cardiomyocyte cells with mitochondria and FUCCI cell-cycle stainings](assets/images/ac16.gif)
 
 ## News
 

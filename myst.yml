@@ -19,6 +19,8 @@ site:
       url: /publications
     - title: Contact
       url: /contact
+    - title: MitoTox
+      url: https://www.mitotox.org
 
 project:
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"

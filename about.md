@@ -45,12 +45,3 @@ Taiwan University. See [People](people) for the full team.
   [https://www.mitotox.org](https://www.mitotox.org)
 - **National Taiwan University** —
   [https://www.ntu.edu.tw](https://www.ntu.edu.tw)
-
-## About this example site
-
-This website is an example built with
-[Jupyter Book](https://jupyterbook.org) (a distribution of the
-[MyST](https://mystmd.org) document engine), modeled on the lab's
-[existing website](https://ntu-mito.webflow.io). It demonstrates how a
-research lab site can be authored in Markdown and published as a static
-site.

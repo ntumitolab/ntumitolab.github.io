@@ -52,6 +52,4 @@ A selection of peer-reviewed publications from the lab. See the
 
 Selected earlier publications (2009–2018) span mitochondrial Ca²⁺
 dynamics, oxidative phosphorylation, O-GlcNAcylation in diabetic hearts,
-and cardiac bioenergetics. See the
-[lab website](https://ntu-mito.webflow.io/publications) for the complete
-list.
+and cardiac bioenergetics.
