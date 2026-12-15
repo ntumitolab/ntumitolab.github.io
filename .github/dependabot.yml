@@ -10,17 +10,9 @@ updates:
           - "*"
     labels:
       - automerge
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    labels:
-      - automerge
-  # - package-ecosystem: "julia"
+  # - package-ecosystem: "pip"
   #   directory: "/"
   #   schedule:
   #     interval: "weekly"
-  #   groups:
-  #     all-julia-packages:
-  #       patterns:
-  #         - "*"
+  #   labels:
+  #     - automerge
