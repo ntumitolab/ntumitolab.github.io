@@ -8,3 +8,4 @@ Website of the **BioMedical Systems Engineering Lab (NTU Mito)**, built with
 
 - MitoTox database: https://www.mitotox.org
 - Old site at webflow: https://ntu-mito.webflow.io/
+- Clouflare mirror: https://ntumitolab.pages.dev
