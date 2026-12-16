@@ -11,14 +11,11 @@ National Taiwan University.
 > No. 1, Sec. 4, Roosevelt Rd.
 > Taipei 10617, Taiwan (R.O.C.)
 
-## Working hours
 
-**9 AM – 5 PM, Monday to Friday**
 
 ## Contact details
 
 - **Email:** [mitontu@gmail.com](mailto:mitontu@gmail.com)
-- **PI email:** [anchiwei86@ntu.edu.tw](mailto:anchiwei86@ntu.edu.tw)
 - **Phone:** +886-2-3366-3543
 
 ## MitoTox Database
