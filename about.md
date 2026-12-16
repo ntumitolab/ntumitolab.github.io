@@ -16,6 +16,7 @@ We ask questions such as:
 
 - How do mitochondria change shape (fission, fusion, mitophagy) to meet
   a cell's energy demands?
+- How do chemicals disrupt mitochondrial function, and can we predict these effects before testing new compounds?
 - How do metabolic networks and genome-scale models explain cellular
   behavior?
 - Can light (photobiomodulation) be used to restore mitochondrial
@@ -30,18 +31,19 @@ for details:
    [MitoTox](https://www.mitotox.org) database.
 2. **Mitochondrial Morphology** — label-free deep learning for
    mitochondrial imaging.
-3. **Mitochondrial Respiration & Signaling** — metabolic modeling with
-   pipeGEM and ODE models.
-4. **Light & Mitochondria** — photobiomodulation mechanisms.
+3. **Mitochondrial Respiration & Signaling** — metabolic network model and cellular ODE models.
+
 
 ## Leadership
 
-The lab is led by **An-Chi Wei, Ph.D.**, Associate Professor at National
+The lab is led by **An-Chi Wei, Ph.D.**, Professor at National
 Taiwan University. See [People](people) for the full team.
 
 ## Affiliations & resources
 
 - **MitoTox Database** —
   [https://www.mitotox.org](https://www.mitotox.org)
+- **Mitochondria: Smart Power Grid in the cell** —
+  [Article](https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/9420)
 - **National Taiwan University** —
   [https://www.ntu.edu.tw](https://www.ntu.edu.tw)
